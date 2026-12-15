@@ -1,0 +1,966 @@
+{
+  "version": 1,
+  "source": "BABOK Guide v3 (2015), printed page offset +10 for supplied PDF",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Introduction",
+      "lessons": [
+        {
+          "id": "1.1",
+          "en": "Purpose of the BABOK Guide",
+          "vi": "Mục đích của BABOK",
+          "from": 1,
+          "to": 2,
+          "notes": [
+            [
+              "Define the profession and establish commonly accepted practices.",
+              "Định nghĩa nghề BA và các thực hành được công nhận; giúp người làm và người tuyển BA hiểu năng lực cần thiết."
+            ],
+            [
+              "A common framework, applicable across initiatives and perspectives.",
+              "Khung chung, tùy biến theo loại sáng kiến; hình thức, thứ tự và mức quan trọng của task có thể khác nhau."
+            ]
+          ],
+          "memory": "Chuẩn nghề, không phải quy trình cứng.",
+          "example": "Một dự án nhỏ có thể ghi nhận yêu cầu bằng backlog thay vì SRS dài.",
+          "trap": "Không đồng nhất BABOK với quy trình phát triển phần mềm.",
+          "questions": [
+            {
+              "id": "CH1-1.1-1",
+              "en": "What is the primary purpose of the BABOK Guide?",
+              "vi": "Mục đích chính của BABOK là gì?",
+              "options": [
+                [
+                  "Mandate a development lifecycle",
+                  "Bắt buộc vòng đời phát triển"
+                ],
+                [
+                  "Define the profession and common practices",
+                  "Định nghĩa nghề và thực hành chung"
+                ],
+                [
+                  "Certify every BA",
+                  "Cấp chứng chỉ cho mọi BA"
+                ],
+                [
+                  "Prescribe document templates",
+                  "Quy định mẫu tài liệu"
+                ]
+              ],
+              "correct": 1,
+              "explanations": [
+                "Không quy định vòng đời.",
+                "Đúng: chuẩn nghề và thực hành chung.",
+                "Chứng chỉ không phải mục đích chính của sách.",
+                "Không áp đặt mẫu tài liệu."
+              ],
+              "source": "BABOK v3 §1.1 · p. 1–2",
+              "type": "single",
+              "difficulty": "foundation"
+            },
+            {
+              "id": "CH1-1.1-2",
+              "en": "A small initiative uses informal BA tasks. Is this consistent with BABOK?",
+              "vi": "Một sáng kiến nhỏ thực hiện task BA không chính thức. Có phù hợp BABOK không?",
+              "options": [
+                [
+                  "No, every task is formal",
+                  "Không, mọi task phải chính thức"
+                ],
+                [
+                  "Only in agile",
+                  "Chỉ Agile"
+                ],
+                [
+                  "Yes, task form may vary by context",
+                  "Có, hình thức task tùy bối cảnh"
+                ],
+                [
+                  "Only with no stakeholders",
+                  "Chỉ khi không có stakeholder"
+                ]
+              ],
+              "correct": 2,
+              "explanations": [
+                "Task có thể không chính thức.",
+                "Không giới hạn Agile.",
+                "Đúng: tùy sáng kiến.",
+                "Không phụ thuộc việc vắng stakeholder."
+              ],
+              "source": "BABOK v3 §1.1 · p. 1–2",
+              "type": "single",
+              "difficulty": "foundation"
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "en": "What is Business Analysis?",
+          "vi": "Phân tích nghiệp vụ là gì?",
+          "from": 2,
+          "to": 2,
+          "notes": [
+            [
+              "Enable change by defining needs and recommending solutions that deliver value to stakeholders.",
+              "BA giúp tổ chức thay đổi bằng cách xác định nhu cầu và đề xuất giải pháp tạo giá trị cho các bên liên quan."
+            ],
+            [
+              "Business analysis applies to strategic, tactical and operational initiatives, including continuous improvement.",
+              "BA làm ở cấp chiến lược, chiến thuật, vận hành; không bị giới hạn trong dự án."
+            ],
+            [
+              "Understand the current state, define the future state and determine activities to move between them.",
+              "Hiểu hiện trạng, xác định tương lai, tìm cách chuyển đổi. Perspectives là góc nhìn tùy bối cảnh."
+            ]
+          ],
+          "memory": "Need → Solution → Change → Value (liên tưởng, không phải quy trình).",
+          "example": "Một đơn vị yêu cầu báo cáo mới. BA tìm nhu cầu giảm thời gian tổng hợp trước khi chọn giải pháp.",
+          "trap": "Không nhảy thẳng vào giải pháp khách hàng nêu.",
+          "questions": [
+            {
+              "id": "CH1-1.2-1",
+              "en": "A stakeholder requests a new report. What best reflects business analysis?",
+              "vi": "Stakeholder muốn báo cáo mới. Hành động nào phản ánh bản chất BA?",
+              "options": [
+                [
+                  "Identify the need and recommend a valuable solution",
+                  "Xác định nhu cầu và đề xuất giải pháp tạo giá trị"
+                ],
+                [
+                  "Immediately write a specification",
+                  "Viết đặc tả ngay"
+                ],
+                [
+                  "Ask developers to implement",
+                  "Yêu cầu Dev triển khai"
+                ],
+                [
+                  "Reject the request",
+                  "Từ chối yêu cầu"
+                ]
+              ],
+              "correct": 0,
+              "explanations": [
+                "Đúng: tập trung nhu cầu và giá trị.",
+                "Đặc tả có thể quá sớm.",
+                "Chưa rõ vấn đề.",
+                "Chưa có căn cứ từ chối."
+              ],
+              "source": "BABOK v3 §1.2 · p. 2",
+              "type": "single",
+              "difficulty": "foundation"
+            },
+            {
+              "id": "CH1-1.2-2",
+              "en": "When can business analysis be performed?",
+              "vi": "BA có thể thực hiện khi nào?",
+              "options": [
+                [
+                  "Only during coding",
+                  "Chỉ khi lập trình"
+                ],
+                [
+                  "Only before projects",
+                  "Chỉ trước dự án"
+                ],
+                [
+                  "Only in IT",
+                  "Chỉ trong CNTT"
+                ],
+                [
+                  "Throughout enterprise evolution and continuous improvement",
+                  "Trong quá trình phát triển và cải tiến liên tục"
+                ]
+              ],
+              "correct": 3,
+              "explanations": [
+                "Phạm vi quá hẹp.",
+                "BA còn làm trong và sau dự án.",
+                "Không giới hạn CNTT.",
+                "Đúng: BA vượt ra ngoài dự án."
+              ],
+              "source": "BABOK v3 §1.2 · p. 2",
+              "type": "single",
+              "difficulty": "foundation"
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "en": "Who is a Business Analyst?",
+          "vi": "Ai là BA?",
+          "from": 2,
+          "to": 3,
+          "notes": [
+            [
+              "A business analyst is anyone performing BA tasks, regardless of title or role.",
+              "BA được xác định bởi công việc, không phải chức danh. Product Owner, Product Manager, Systems Analyst, Business Architect, Data Analyst, Enterprise Analyst, Management Consultant, Process Analyst, Business Systems Analyst và Requirements Engineer đều có thể thực hiện BA."
+            ],
+            [
+              "Discover, synthesize and analyze information; uncover actual needs behind expressed desires.",
+              "Tìm, tổng hợp, phân tích thông tin từ công cụ, quy trình, tài liệu và stakeholder; làm rõ nhu cầu thật và nguyên nhân."
+            ],
+            [
+              "Understand goals, analyze needs and solutions, devise strategies, drive change and facilitate collaboration.",
+              "Hiểu mục tiêu, phân tích nhu cầu/giải pháp, xây dựng chiến lược, thúc đẩy thay đổi và phối hợp."
+            ]
+          ],
+          "memory": "BA = việc làm, không phải tên chức danh.",
+          "example": "Khách muốn Export Excel; nhu cầu thật có thể là giảm thời gian tổng hợp thủ công.",
+          "trap": "Mong muốn được nói ra chưa chắc là nhu cầu thực.",
+          "questions": [
+            {
+              "id": "CH1-1.3-1",
+              "en": "A product owner performs BA tasks. Who is considered a business analyst?",
+              "vi": "Product Owner thực hiện task BA. Ai được coi là BA?",
+              "options": [
+                [
+                  "Only people titled BA",
+                  "Chỉ người có chức danh BA"
+                ],
+                [
+                  "Only certified CBAP holders",
+                  "Chỉ người có CBAP"
+                ],
+                [
+                  "Anyone performing BA tasks",
+                  "Bất kỳ ai thực hiện task BA"
+                ],
+                [
+                  "Only requirements engineers",
+                  "Chỉ kỹ sư yêu cầu"
+                ]
+              ],
+              "correct": 2,
+              "explanations": [
+                "Chức danh không quyết định.",
+                "Không cần chứng chỉ để thực hiện BA.",
+                "Đúng: căn cứ công việc.",
+                "Quá hẹp."
+              ],
+              "source": "BABOK v3 §1.3 · p. 2–3",
+              "type": "single",
+              "difficulty": "foundation"
+            },
+            {
+              "id": "CH1-1.3-2",
+              "en": "A user asks for an export button. What should the BA investigate?",
+              "vi": "Người dùng yêu cầu nút Export. BA nên tìm hiểu gì?",
+              "options": [
+                [
+                  "The underlying need and cause",
+                  "Nhu cầu và nguyên nhân sâu xa"
+                ],
+                [
+                  "The button color first",
+                  "Màu nút trước"
+                ],
+                [
+                  "The developer's favorite framework",
+                  "Framework Dev thích"
+                ],
+                [
+                  "The user's job title only",
+                  "Chỉ chức danh người dùng"
+                ]
+              ],
+              "correct": 0,
+              "explanations": [
+                "Đúng: làm rõ nhu cầu thật.",
+                "Chi tiết thiết kế quá sớm.",
+                "Không giải quyết nhu cầu.",
+                "Chức danh không đủ."
+              ],
+              "source": "BABOK v3 §1.3 · p. 2–3",
+              "type": "single",
+              "difficulty": "foundation"
+            }
+          ]
+        },
+        {
+          "id": "1.4",
+          "en": "Structure of the BABOK Guide",
+          "vi": "Cấu trúc BABOK",
+          "from": 3,
+          "to": 4,
+          "notes": [
+            [
+              "Core content: tasks organized into knowledge areas.",
+              "Nội dung cốt lõi là task được tổ chức thành các Knowledge Area, liên quan logic nhưng không nhất thiết tuần tự."
+            ],
+            [
+              "Extended content: key concepts, underlying competencies, techniques and perspectives.",
+              "Nội dung mở rộng hỗ trợ BA thực hiện task: khái niệm, năng lực, kỹ thuật và góc nhìn."
+            ]
+          ],
+          "memory": "Task = làm gì; Technique = làm thế nào; Competency = năng lực; Perspective = góc nhìn.",
+          "example": "Phân tích yêu cầu là công việc; phỏng vấn là kỹ thuật thực hiện.",
+          "trap": "Không xem Knowledge Area là giai đoạn dự án.",
+          "questions": [
+            {
+              "id": "CH1-1.4-1",
+              "en": "What forms the core content of BABOK?",
+              "vi": "Nội dung cốt lõi của BABOK là gì?",
+              "options": [
+                [
+                  "Tools only",
+                  "Chỉ công cụ"
+                ],
+                [
+                  "Perspectives only",
+                  "Chỉ góc nhìn"
+                ],
+                [
+                  "Job titles",
+                  "Chức danh"
+                ],
+                [
+                  "Tasks organized into knowledge areas",
+                  "Task được tổ chức theo vùng kiến thức"
+                ]
+              ],
+              "correct": 3,
+              "explanations": [
+                "Công cụ hỗ trợ.",
+                "Góc nhìn là phần mở rộng.",
+                "Không phải nội dung cốt lõi.",
+                "Đúng: task và Knowledge Area."
+              ],
+              "source": "BABOK v3 §1.4 · p. 3–4",
+              "type": "single",
+              "difficulty": "foundation"
+            },
+            {
+              "id": "CH1-1.4-2",
+              "en": "Are knowledge areas sequential phases?",
+              "vi": "Knowledge Area có phải các giai đoạn tuần tự không?",
+              "options": [
+                [
+                  "Yes, always",
+                  "Luôn đúng"
+                ],
+                [
+                  "No, tasks are logically related",
+                  "Không, task liên quan logic"
+                ],
+                [
+                  "Only when using IT",
+                  "Chỉ trong IT"
+                ],
+                [
+                  "Only before deployment",
+                  "Chỉ trước triển khai"
+                ]
+              ],
+              "correct": 1,
+              "explanations": [
+                "BABOK không quy định thứ tự.",
+                "Đúng: nhóm theo logic.",
+                "Không phụ thuộc IT.",
+                "Không phụ thuộc triển khai."
+              ],
+              "source": "BABOK v3 §1.4 · p. 3–4",
+              "type": "single",
+              "difficulty": "foundation"
+            }
+          ]
+        },
+        {
+          "id": "1.4.1",
+          "en": "Key Concepts",
+          "vi": "Khái niệm nền tảng",
+          "from": 4,
+          "to": 4,
+          "notes": [
+            [
+              "BACCM, key terms, requirements classification, stakeholders, requirements and design.",
+              "5 nhóm nền tảng: BACCM, thuật ngữ, phân loại yêu cầu, stakeholder, yêu cầu và thiết kế."
+            ],
+            [
+              "Key concepts provide the foundation for understanding the guide.",
+              "Khái niệm chung giúp thống nhất cách hiểu toàn bộ BABOK; học chi tiết ở chương 2."
+            ]
+          ],
+          "memory": "5 nhóm: Mô hình – Thuật ngữ – Phân loại – Người – Yêu cầu/Thiết kế.",
+          "example": "Cùng thống nhất 'requirement' và 'design' trước khi phân tích.",
+          "trap": "Key Concepts không phải một Knowledge Area.",
+          "questions": [
+            {
+              "id": "CH1-1.4.1-1",
+              "en": "Which is part of Business Analysis Key Concepts?",
+              "vi": "Nội dung nào thuộc Key Concepts?",
+              "options": [
+                [
+                  "BACCM",
+                  "Mô hình BACCM"
+                ],
+                [
+                  "Project scheduling",
+                  "Lập lịch dự án"
+                ],
+                [
+                  "Programming syntax",
+                  "Cú pháp lập trình"
+                ],
+                [
+                  "Deployment pipelines",
+                  "Pipeline triển khai"
+                ]
+              ],
+              "correct": 0,
+              "explanations": [
+                "Đúng: BACCM thuộc chương 2.",
+                "Không phải nhóm Key Concepts.",
+                "Không phải.",
+                "Không phải."
+              ],
+              "source": "BABOK v3 §1.4.1 · p. 4",
+              "type": "single",
+              "difficulty": "foundation"
+            },
+            {
+              "id": "CH1-1.4.1-2",
+              "en": "Why study Key Concepts?",
+              "vi": "Vì sao học Key Concepts?",
+              "options": [
+                [
+                  "To replace all tasks",
+                  "Thay thế mọi task"
+                ],
+                [
+                  "To enforce one solution",
+                  "Ép dùng một giải pháp"
+                ],
+                [
+                  "To establish a common foundation",
+                  "Tạo nền tảng hiểu chung"
+                ],
+                [
+                  "To eliminate stakeholders",
+                  "Loại stakeholder"
+                ]
+              ],
+              "correct": 2,
+              "explanations": [
+                "Không thay thế task.",
+                "Không áp đặt giải pháp.",
+                "Đúng: nền tảng cho toàn sách.",
+                "Stakeholder là khái niệm quan trọng."
+              ],
+              "source": "BABOK v3 §1.4.1 · p. 4",
+              "type": "single",
+              "difficulty": "foundation"
+            }
+          ]
+        },
+        {
+          "id": "1.4.2",
+          "en": "Knowledge Areas",
+          "vi": "Các vùng kiến thức",
+          "from": 4,
+          "to": 5,
+          "notes": [
+            [
+              "Planning and Monitoring: organize BA and stakeholder efforts. Elicitation and Collaboration: prepare, elicit, confirm, communicate and collaborate.",
+              "Planning: tổ chức công việc BA và stakeholder. Elicitation: chuẩn bị, khai thác, xác nhận, truyền đạt và phối hợp."
+            ],
+            [
+              "Requirements Life Cycle Management: trace, maintain and manage changes from inception to retirement. Strategy Analysis: identify business needs and align change strategy.",
+              "RLCM: quản lý yêu cầu/thiết kế từ hình thành tới ngừng sử dụng, liên kết và đồng thuận thay đổi. Strategy: xác định nhu cầu và định hướng thay đổi."
+            ],
+            [
+              "RADD: structure, model, verify, validate and recommend valuable solution options. Solution Evaluation: assess performance and value, recommend removing barriers.",
+              "RADD: phân tích, mô hình hóa, kiểm tra, xác nhận, đánh giá phương án và giá trị. Solution Evaluation: đánh giá hiệu quả, giá trị, đề xuất gỡ rào cản."
+            ]
+          ],
+          "memory": "Tổ chức – Hỏi – Quản – Định hướng – Phân tích – Đánh giá (không phải thứ tự bắt buộc).",
+          "example": "Khi một hệ thống chạy kém, BA có thể bắt đầu bằng Solution Evaluation rồi phân tích nhu cầu.",
+          "trap": "Các vùng kiến thức có thể song song, không phải waterfall.",
+          "questions": [
+            {
+              "id": "CH1-1.4.2-1",
+              "en": "Which knowledge area assesses value delivered by a solution in use?",
+              "vi": "KA nào đánh giá giá trị của giải pháp đang sử dụng?",
+              "options": [
+                [
+                  "Strategy Analysis",
+                  "Phân tích chiến lược"
+                ],
+                [
+                  "Solution Evaluation",
+                  "Đánh giá giải pháp"
+                ],
+                [
+                  "Elicitation and Collaboration",
+                  "Khai thác và phối hợp"
+                ],
+                [
+                  "Planning and Monitoring",
+                  "Lập kế hoạch và giám sát"
+                ]
+              ],
+              "correct": 1,
+              "explanations": [
+                "Tập trung nhu cầu và chiến lược.",
+                "Đúng: đo hiệu quả và giá trị.",
+                "Tập trung khai thác và phối hợp.",
+                "Tập trung tổ chức BA."
+              ],
+              "source": "BABOK v3 §1.4.2 · p. 4–5",
+              "type": "single",
+              "difficulty": "foundation"
+            },
+            {
+              "id": "CH1-1.4.2-2",
+              "en": "Which knowledge area manages requirements from inception to retirement?",
+              "vi": "KA nào quản lý yêu cầu từ hình thành tới ngừng sử dụng?",
+              "options": [
+                [
+                  "Solution Evaluation",
+                  "Đánh giá giải pháp"
+                ],
+                [
+                  "Strategy Analysis",
+                  "Phân tích chiến lược"
+                ],
+                [
+                  "RADD",
+                  "Phân tích yêu cầu và định nghĩa thiết kế"
+                ],
+                [
+                  "Requirements Life Cycle Management",
+                  "Quản lý vòng đời yêu cầu"
+                ]
+              ],
+              "correct": 3,
+              "explanations": [
+                "Đánh giá giải pháp.",
+                "Định hướng thay đổi.",
+                "Phân tích và thiết kế.",
+                "Đúng: quản lý vòng đời."
+              ],
+              "source": "BABOK v3 §1.4.2 · p. 4–5",
+              "type": "single",
+              "difficulty": "foundation"
+            }
+          ]
+        },
+        {
+          "id": "1.4.3",
+          "en": "Tasks",
+          "vi": "Công việc BA",
+          "from": 5,
+          "to": 7,
+          "notes": [
+            [
+              "A task is a discrete piece of BA work; tasks may be formal or informal, sequential, iterative or simultaneous.",
+              "Task là phần việc riêng biệt; có thể chính thức hoặc không, tuần tự, lặp hoặc song song. Bắt đầu bất cứ task nào khi đủ đầu vào; thường gặp Analyze Current State hoặc Measure Solution Performance."
+            ],
+            [
+              "Purpose, Description, Inputs, Elements, Guidelines and Tools, Techniques, Stakeholders, Outputs.",
+              "8 thành phần: mục đích/giá trị, mô tả, đầu vào, khái niệm thực hiện, tài nguyên hướng dẫn/công cụ, kỹ thuật, bên liên quan, đầu ra."
+            ],
+            [
+              "Inputs may be external or produced by tasks; they need only be sufficiently complete. Elements are not mandatory; stakeholder roles are not mandatory.",
+              "Đầu vào có thể từ ngoài hoặc task khác, chỉ cần đủ để bắt đầu; elements và vai trò stakeholder không bắt buộc đủ."
+            ],
+            [
+              "Outputs are created, transformed or changed in state; they may be part of deliverables and need not be final for subsequent work.",
+              "Đầu ra được tạo, biến đổi hoặc đổi trạng thái; có thể là một phần tài liệu và không cần hoàn thiện cuối cùng để task sau bắt đầu. Sơ đồ Inputs thể hiện đầu vào, đầu ra, task sử dụng đầu ra và guidelines/tools."
+            ]
+          ],
+          "memory": "Tại sao – Làm gì – Cần gì – Hiểu gì – Dùng gì – Cách nào – Ai – Kết quả.",
+          "example": "Dev có thể bắt đầu phân tích phần yêu cầu đã đủ thông tin dù toàn bộ SRS chưa hoàn thiện.",
+          "trap": "Input/Output không bắt buộc hoàn chỉnh 100%; task không theo thứ tự cố định.",
+          "questions": [
+            {
+              "id": "CH1-1.4.3-1",
+              "en": "An input is not final but sufficient to start another task. What should the BA do?",
+              "vi": "Input chưa hoàn chỉnh cuối cùng nhưng đủ để bắt đầu task khác. BA nên làm gì?",
+              "options": [
+                [
+                  "Wait until final approval in all cases",
+                  "Luôn chờ phê duyệt cuối cùng"
+                ],
+                [
+                  "Discard the input",
+                  "Bỏ đầu vào"
+                ],
+                [
+                  "Start the task if the necessary information is present",
+                  "Bắt đầu khi đủ thông tin cần thiết"
+                ],
+                [
+                  "Skip all subsequent tasks",
+                  "Bỏ mọi task tiếp theo"
+                ]
+              ],
+              "correct": 2,
+              "explanations": [
+                "Không bắt buộc hoàn chỉnh.",
+                "Không cần bỏ.",
+                "Đúng: đủ thông tin là được.",
+                "Không có căn cứ bỏ."
+              ],
+              "source": "BABOK v3 §1.4.3 · p. 5–7",
+              "type": "single",
+              "difficulty": "foundation"
+            },
+            {
+              "id": "CH1-1.4.3-2",
+              "en": "Which task component lists people likely to participate or be affected?",
+              "vi": "Thành phần nào liệt kê người có thể tham gia hoặc chịu tác động?",
+              "options": [
+                [
+                  "Stakeholders",
+                  "Các bên liên quan"
+                ],
+                [
+                  "Inputs",
+                  "Đầu vào"
+                ],
+                [
+                  "Elements",
+                  "Thành phần"
+                ],
+                [
+                  "Outputs",
+                  "Đầu ra"
+                ]
+              ],
+              "correct": 0,
+              "explanations": [
+                "Đúng; vai trò không bắt buộc đủ.",
+                "Thông tin đầu vào.",
+                "Khái niệm để thực hiện.",
+                "Kết quả task."
+              ],
+              "source": "BABOK v3 §1.4.3 · p. 5–7",
+              "type": "single",
+              "difficulty": "foundation"
+            }
+          ]
+        },
+        {
+          "id": "1.4.4",
+          "en": "Underlying Competencies",
+          "vi": "Năng lực nền tảng",
+          "from": 7,
+          "to": 8,
+          "notes": [
+            [
+              "Knowledge, skills, behaviours, characteristics and personal qualities support effective BA work.",
+              "Kiến thức, kỹ năng, hành vi, đặc điểm và phẩm chất hỗ trợ BA; không chỉ riêng nghề BA."
+            ],
+            [
+              "Purpose, Definition, Effectiveness Measures.",
+              "Cấu trúc: lý do cần năng lực, định nghĩa kỹ năng/chuyên môn, cách nhận biết năng lực được thể hiện hiệu quả."
+            ]
+          ],
+          "memory": "Năng lực: Vì sao – Là gì – Đo thế nào.",
+          "example": "Kỹ năng giao tiếp giúp BA làm rõ mâu thuẫn; đo qua khả năng người tham gia hiểu và thống nhất.",
+          "trap": "Competency không phải Technique.",
+          "questions": [
+            {
+              "id": "CH1-1.4.4-1",
+              "en": "Which component shows whether a competency is demonstrated?",
+              "vi": "Thành phần nào cho biết năng lực đang được thể hiện?",
+              "options": [
+                [
+                  "Inputs",
+                  "Đầu vào"
+                ],
+                [
+                  "Usage Considerations",
+                  "Cân nhắc sử dụng"
+                ],
+                [
+                  "Stakeholders",
+                  "Bên liên quan"
+                ],
+                [
+                  "Effectiveness Measures",
+                  "Thước đo hiệu quả"
+                ]
+              ],
+              "correct": 3,
+              "explanations": [
+                "Thuộc cấu trúc task.",
+                "Thuộc technique.",
+                "Không phải thước đo.",
+                "Đúng: dấu hiệu thể hiện năng lực."
+              ],
+              "source": "BABOK v3 §1.4.4 · p. 7–8",
+              "type": "single",
+              "difficulty": "foundation"
+            },
+            {
+              "id": "CH1-1.4.4-2",
+              "en": "Are underlying competencies unique to business analysis?",
+              "vi": "Năng lực nền tảng chỉ có ở nghề BA?",
+              "options": [
+                [
+                  "Yes, always",
+                  "Luôn đúng"
+                ],
+                [
+                  "No, they can support other professions too",
+                  "Không, cũng hỗ trợ nghề khác"
+                ],
+                [
+                  "Only in IT",
+                  "Chỉ IT"
+                ],
+                [
+                  "Only for CBAP holders",
+                  "Chỉ người có CBAP"
+                ]
+              ],
+              "correct": 1,
+              "explanations": [
+                "Không chỉ riêng BA.",
+                "Đúng: không độc quyền.",
+                "Không giới hạn IT.",
+                "Không cần chứng chỉ."
+              ],
+              "source": "BABOK v3 §1.4.4 · p. 7–8",
+              "type": "single",
+              "difficulty": "foundation"
+            }
+          ]
+        },
+        {
+          "id": "1.4.5",
+          "en": "Techniques",
+          "vi": "Kỹ thuật",
+          "from": 8,
+          "to": 8,
+          "notes": [
+            [
+              "Techniques describe ways to perform tasks; several may be used alternatively or together.",
+              "Technique là cách thực hiện task; có thể chọn thay thế hoặc kết hợp nhiều kỹ thuật. Danh sách không đầy đủ; BA được khuyến khích điều chỉnh hoặc tạo kỹ thuật phù hợp."
+            ],
+            [
+              "Purpose, Description, Elements, Usage Considerations.",
+              "Cấu trúc: mục đích và khi nào dùng; mô tả cách dùng; khái niệm chính; điều kiện làm kỹ thuật hiệu quả hơn hoặc kém hiệu quả."
+            ]
+          ],
+          "memory": "Task = làm gì; Technique = làm bằng cách nào.",
+          "example": "Khai thác yêu cầu bằng interview kết hợp workshop.",
+          "trap": "50 techniques không phải giới hạn bắt buộc.",
+          "questions": [
+            {
+              "id": "CH1-1.4.5-1",
+              "en": "Can a BA adapt a technique to a specific situation?",
+              "vi": "BA có thể điều chỉnh kỹ thuật theo tình huống không?",
+              "options": [
+                [
+                  "Yes, to suit the task goals",
+                  "Có, để phù hợp mục tiêu task"
+                ],
+                [
+                  "No, never",
+                  "Không bao giờ"
+                ],
+                [
+                  "Only if IIBA approves",
+                  "Chỉ khi IIBA duyệt"
+                ],
+                [
+                  "Only if the technique is unlisted",
+                  "Chỉ kỹ thuật ngoài sách"
+                ]
+              ],
+              "correct": 0,
+              "explanations": [
+                "Đúng: tùy biến được khuyến khích.",
+                "Sai: không cứng nhắc.",
+                "Không yêu cầu phê duyệt IIBA.",
+                "Có thể điều chỉnh kỹ thuật sẵn có."
+              ],
+              "source": "BABOK v3 §1.4.5 · p. 8",
+              "type": "single",
+              "difficulty": "foundation"
+            },
+            {
+              "id": "CH1-1.4.5-2",
+              "en": "Which section explains conditions where a technique may be more or less effective?",
+              "vi": "Mục nào giải thích điều kiện kỹ thuật hiệu quả hơn/kém hơn?",
+              "options": [
+                [
+                  "Purpose",
+                  "Mục đích"
+                ],
+                [
+                  "Elements",
+                  "Thành phần"
+                ],
+                [
+                  "Usage Considerations",
+                  "Cân nhắc sử dụng"
+                ],
+                [
+                  "Stakeholders",
+                  "Bên liên quan"
+                ]
+              ],
+              "correct": 2,
+              "explanations": [
+                "Mục đích và trường hợp dùng.",
+                "Khái niệm chính.",
+                "Đúng: điều kiện hiệu quả.",
+                "Không thuộc cấu trúc technique."
+              ],
+              "source": "BABOK v3 §1.4.5 · p. 8",
+              "type": "single",
+              "difficulty": "foundation"
+            }
+          ]
+        },
+        {
+          "id": "1.4.6",
+          "en": "Perspectives",
+          "vi": "Góc nhìn",
+          "from": 9,
+          "to": 10,
+          "notes": [
+            [
+              "Agile, Business Intelligence, Information Technology, Business Architecture, Business Process Management.",
+              "5 góc nhìn: Agile, BI, IT, Kiến trúc nghiệp vụ, Quản lý quy trình nghiệp vụ; không bao quát mọi bối cảnh, không loại trừ nhau."
+            ],
+            [
+              "Change Scope, Business Analysis Scope, Methodologies/Approaches/Techniques, Underlying Competencies, Impact on Knowledge Areas.",
+              "5 thành phần: phạm vi thay đổi và tác động, phạm vi BA gồm bên liên quan/vai trò/kết quả, phương pháp đặc thù, năng lực nổi bật, cách áp dụng hoặc điều chỉnh Knowledge Area."
+            ],
+            [
+              "Business Architecture lists reference models; BPM lists frameworks instead of approaches. Perspective-specific techniques supplement the Techniques chapter.",
+              "Business Architecture dùng reference models thay methodologies/approaches; BPM dùng frameworks thay approaches; kỹ thuật riêng bổ sung các kỹ thuật chưa có trong chương 10."
+            ]
+          ],
+          "memory": "Perspective = chiếc kính nhìn bối cảnh.",
+          "example": "Nền tảng báo cáo có thể đồng thời dùng góc nhìn BI và IT.",
+          "trap": "Perspectives không loại trừ nhau và không phải danh sách đầy đủ.",
+          "questions": [
+            {
+              "id": "CH1-1.4.6-1",
+              "en": "An initiative uses BI and IT perspectives together. Is this valid?",
+              "vi": "Một sáng kiến dùng cả BI và IT. Có hợp lệ không?",
+              "options": [
+                [
+                  "No, only one is permitted",
+                  "Không, chỉ một"
+                ],
+                [
+                  "Yes, perspectives are not mutually exclusive",
+                  "Có, các góc nhìn không loại trừ nhau"
+                ],
+                [
+                  "Only if it is a small project",
+                  "Chỉ dự án nhỏ"
+                ],
+                [
+                  "Only after implementation",
+                  "Chỉ sau triển khai"
+                ]
+              ],
+              "correct": 1,
+              "explanations": [
+                "Không giới hạn một.",
+                "Đúng: nhiều góc nhìn cùng lúc.",
+                "Không phụ thuộc quy mô.",
+                "Không phụ thuộc thời điểm."
+              ],
+              "source": "BABOK v3 §1.4.6 · p. 9–10",
+              "type": "single",
+              "difficulty": "foundation"
+            },
+            {
+              "id": "CH1-1.4.6-2",
+              "en": "What does Impact on Knowledge Areas describe?",
+              "vi": "Impact on Knowledge Areas mô tả gì?",
+              "options": [
+                [
+                  "The mandatory order of tasks",
+                  "Thứ tự bắt buộc"
+                ],
+                [
+                  "The BA job title",
+                  "Chức danh BA"
+                ],
+                [
+                  "The number of project staff",
+                  "Số nhân sự"
+                ],
+                [
+                  "How knowledge areas are applied or modified in the perspective",
+                  "Cách KA được áp dụng hoặc điều chỉnh theo góc nhìn"
+                ]
+              ],
+              "correct": 3,
+              "explanations": [
+                "Không có thứ tự bắt buộc.",
+                "Không phải chức danh.",
+                "Không phải số nhân sự.",
+                "Đúng: ánh xạ thực hành và task theo bối cảnh."
+              ],
+              "source": "BABOK v3 §1.4.6 · p. 9–10",
+              "type": "single",
+              "difficulty": "foundation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Business Analysis Key Concepts",
+      "lessons": []
+    },
+    {
+      "id": 3,
+      "title": "Business Analysis Planning and Monitoring",
+      "lessons": []
+    },
+    {
+      "id": 4,
+      "title": "Elicitation and Collaboration",
+      "lessons": []
+    },
+    {
+      "id": 5,
+      "title": "Requirements Life Cycle Management",
+      "lessons": []
+    },
+    {
+      "id": 6,
+      "title": "Strategy Analysis",
+      "lessons": []
+    },
+    {
+      "id": 7,
+      "title": "Requirements Analysis and Design Definition",
+      "lessons": []
+    },
+    {
+      "id": 8,
+      "title": "Solution Evaluation",
+      "lessons": []
+    },
+    {
+      "id": 9,
+      "title": "Underlying Competencies",
+      "lessons": []
+    },
+    {
+      "id": 10,
+      "title": "Techniques",
+      "lessons": []
+    },
+    {
+      "id": 11,
+      "title": "Perspectives",
+      "lessons": []
+    }
+  ]
+}

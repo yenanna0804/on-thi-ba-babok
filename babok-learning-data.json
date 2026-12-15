@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "source": "BABOK Guide v3 (2015), printed page offset +10 for supplied PDF",
   "chapters": [
     {
@@ -92,7 +92,32 @@
               "type": "single",
               "difficulty": "foundation"
             }
-          ]
+          ],
+          "teaching": {
+            "goal": "Hiểu BABOK giúp ích gì cho BA, và vì sao không nên coi nó là quy trình bắt buộc.",
+            "story": "Giả sử bạn chuyển từ dự án Callbot sang một dự án quản lý dữ liệu. Dự án cũ dùng SRS chi tiết, dự án mới dùng backlog. Hai nơi làm việc khác nhau, nhưng đều cần hiểu vấn đề, làm rõ nhu cầu, trao đổi với người dùng và đánh giá giải pháp. Vậy có chuẩn chung nào giúp bạn biết mình đang làm đúng nghề BA không? Đó là vai trò của BABOK.",
+            "parts": [
+              [
+                "BABOK sinh ra để làm gì?",
+                "Thứ nhất, định nghĩa nghề BA: người làm BA thực sự cần làm những công việc gì và có năng lực gì. Thứ hai, tập hợp những cách làm đã được cộng đồng BA công nhận. Nhờ đó, cả người làm BA lẫn người tuyển BA có một cách hiểu chung.",
+                "Define the profession = định nghĩa nghề; commonly accepted practices = các thực hành được công nhận rộng rãi."
+              ],
+              [
+                "Chuẩn chung khác quy trình cứng như thế nào?",
+                "BABOK chỉ ra những việc BA có thể cần thực hiện, nhưng không bắt buộc mọi dự án làm theo cùng một thứ tự hay tạo cùng loại tài liệu. Bạn chọn cách làm phù hợp với mục tiêu và tình huống thực tế.",
+                "Common framework = khung chung; task form, order and importance may vary = hình thức, thứ tự và mức quan trọng có thể thay đổi."
+              ],
+              [
+                "BA có phải chỉ làm trong dự án?",
+                "Không. Trước dự án, BA có thể làm rõ lý do thay đổi. Trong dự án, BA phân tích yêu cầu và thiết kế. Sau dự án, BA có thể đánh giá kết quả. Đây là ví dụ về phạm vi BA, không phải thứ tự bắt buộc của các vùng kiến thức.",
+                "Pre-project = trước dự án; post-project = sau dự án; continuous improvement = cải tiến liên tục."
+              ]
+            ],
+            "check": [
+              "Dự án không viết SRS mà dùng user story. Có đồng nghĩa không tuân theo BABOK không?",
+              "Không. BABOK là khung thực hành chung; hình thức tài liệu và cách thực hiện task tùy bối cảnh."
+            ]
+          }
         },
         {
           "id": "1.2",
@@ -184,7 +209,37 @@
               "type": "single",
               "difficulty": "foundation"
             }
-          ]
+          ],
+          "teaching": {
+            "goal": "Hiểu mục tiêu thật của nghề BA: giúp tổ chức thay đổi để tạo ra giá trị, chứ không chỉ ghi yêu cầu.",
+            "story": "Hãy tưởng tượng phòng kinh doanh mất 2 giờ mỗi ngày để tổng hợp báo cáo. Họ yêu cầu thêm nút Export Excel. Nếu bạn chuyển ngay yêu cầu đó cho Dev, nút có thể hoạt động đúng nhưng nhân viên vẫn mất nhiều thời gian xử lý file. BA phải hỏi: tại sao cần Export, đang mất thời gian ở bước nào, và cách nào giúp giảm công việc thật sự?",
+            "parts": [
+              [
+                "Tách 4 ý trong định nghĩa BA",
+                "Need là nhu cầu (giảm thời gian tổng hợp). Solution là giải pháp (có thể là báo cáo tự động hoặc Export phù hợp). Change là sự chuyển đổi từ cách làm cũ sang cách làm mới. Value là lợi ích người liên quan nhận được (ví dụ giảm thời gian). BA xác định nhu cầu và đề xuất giải pháp có khả năng tạo ra giá trị để hỗ trợ thay đổi.",
+                "Define needs = xác định nhu cầu; recommend solutions = đề xuất giải pháp; enable change = tạo điều kiện thay đổi; deliver value to stakeholders = mang giá trị cho các bên liên quan."
+              ],
+              [
+                "Current State và Future State",
+                "Hiện tại mất 2 giờ mỗi ngày. Mong muốn chỉ mất 15 phút. BA tìm hiểu hai trạng thái và xác định cần làm gì để thu hẹp khoảng cách. Chỉ xây tính năng mà không biết trạng thái mong muốn thì khó đánh giá có giải quyết đúng vấn đề không.",
+                "Current state = hiện trạng; future state = trạng thái tương lai."
+              ],
+              [
+                "BA có thể làm ở 3 cấp độ",
+                "Strategic: doanh nghiệp chọn mục tiêu lớn, chẳng hạn tăng hiệu quả khai thác dữ liệu. Tactical: chọn cách thực hiện mục tiêu, chẳng hạn triển khai nền tảng dữ liệu tập trung. Operational: cải tiến việc hằng ngày, chẳng hạn tự động tổng hợp báo cáo. BA có thể tham gia cả ba.",
+                "Strategic = chiến lược; tactical = chiến thuật; operational = vận hành."
+              ],
+              [
+                "Góc nhìn thay đổi theo bối cảnh",
+                "Cùng một sáng kiến có thể cần góc nhìn công nghệ thông tin để tích hợp hệ thống và góc nhìn BI để phân tích dữ liệu. BA không bị giới hạn ở phần mềm hay một cách tiếp cận duy nhất.",
+                "Perspective = góc nhìn; context = bối cảnh."
+              ]
+            ],
+            "check": [
+              "Nếu hệ thống đúng tất cả yêu cầu đã ghi nhưng người dùng không giảm được công sức, BA có thể kết luận đã tạo giá trị chưa?",
+              "Chưa thể kết luận. Cần đánh giá giải pháp có đáp ứng nhu cầu và mang lại giá trị mong muốn hay không."
+            ]
+          }
         },
         {
           "id": "1.3",
@@ -276,7 +331,32 @@
               "type": "single",
               "difficulty": "foundation"
             }
-          ]
+          ],
+          "teaching": {
+            "goal": "Phân biệt người có chức danh BA với người thực sự làm công việc phân tích nghiệp vụ.",
+            "story": "Khách hàng nói: thêm chức năng xuất Excel. Một người có chức danh BA ghi lại nguyên văn. Một Product Owner hỏi vì sao cần xuất, ai dùng, dữ liệu đang lấy ở đâu và đề xuất tự động hóa báo cáo. Product Owner đang thực hiện công việc BA, dù chức danh không phải Business Analyst.",
+            "parts": [
+              [
+                "Ai được gọi là BA theo BABOK?",
+                "Bất kỳ người nào thực hiện các task phân tích nghiệp vụ. Chức danh có thể là Product Owner, Product Manager, Data Analyst, Business Architect, Business Systems Analyst, Enterprise Analyst, Management Consultant, Process Analyst, Requirements Engineer hoặc Systems Analyst. Điều quyết định là công việc họ làm.",
+                "Regardless of job title or organizational role = bất kể chức danh hoặc vai trò tổ chức."
+              ],
+              [
+                "Tìm nhu cầu thực sự như thế nào?",
+                "Đừng chỉ nghe một câu yêu cầu. Hãy xem quy trình đang vận hành, tài liệu, dữ liệu từ công cụ và trao đổi với nhiều bên. Ghép các thông tin lại rồi phân tích nguyên nhân. Mong muốn xuất Excel có thể xuất phát từ việc người dùng không xem được báo cáo đúng lúc.",
+                "Discover = tìm ra; synthesize = tổng hợp; analyze = phân tích; expressed desire = mong muốn đã nói ra; actual need = nhu cầu thực sự."
+              ],
+              [
+                "BA làm những việc gì?",
+                "Hiểu vấn đề và mục tiêu của tổ chức; phân tích nhu cầu và giải pháp; xây dựng chiến lược; thúc đẩy thay đổi; giúp stakeholder phối hợp. Sau đó BA góp phần bảo đảm giải pháp được thiết kế và triển khai phù hợp với nhu cầu.",
+                "Understand problems and goals; analyze needs and solutions; devise strategies; drive change; facilitate stakeholder collaboration."
+              ]
+            ],
+            "check": [
+              "Một Product Owner đang tìm nguyên nhân gốc rễ và phân tích giải pháp. Người đó có đang làm BA không?",
+              "Có. Căn cứ vào task thực hiện, không phải chức danh."
+            ]
+          }
         },
         {
           "id": "1.4",
@@ -364,7 +444,27 @@
               "type": "single",
               "difficulty": "foundation"
             }
-          ]
+          ],
+          "teaching": {
+            "goal": "Nhìn được cấu trúc BABOK như một bộ công cụ thay vì một danh sách thuật ngữ dài.",
+            "story": "Ví dụ bạn cần khai thác yêu cầu báo cáo. Công việc phải làm là khai thác thông tin. Bạn có thể phỏng vấn người dùng, cần kỹ năng lắng nghe, hiểu khái niệm stakeholder và tùy bối cảnh có thể dùng góc nhìn BI. Mỗi thứ có vai trò khác nhau trong BABOK.",
+            "parts": [
+              [
+                "Nội dung cốt lõi: BA làm việc gì?",
+                "Task là từng công việc BA thực hiện. Knowledge Area gom những task có liên quan về mục đích thành nhóm. BABOK có 6 vùng kiến thức; các vùng này không phải 6 bước bắt buộc.",
+                "Core content = nội dung cốt lõi; task = công việc; knowledge area = vùng kiến thức."
+              ],
+              [
+                "Nội dung mở rộng: làm việc đó tốt hơn bằng gì?",
+                "Key Concepts giúp bạn hiểu ngôn ngữ chung. Underlying Competencies là năng lực cần có. Techniques là cách thực hiện task. Perspectives giúp điều chỉnh cách làm theo bối cảnh. Ví dụ phỏng vấn là kỹ thuật, còn lắng nghe là năng lực.",
+                "Extended content = nội dung mở rộng; technique = kỹ thuật; competency = năng lực; perspective = góc nhìn."
+              ]
+            ],
+            "check": [
+              "Phỏng vấn là Task hay Technique?",
+              "Phỏng vấn là Technique, tức một cách thực hiện công việc. Task mô tả công việc cần hoàn thành."
+            ]
+          }
         },
         {
           "id": "1.4.1",
@@ -452,7 +552,27 @@
               "type": "single",
               "difficulty": "foundation"
             }
-          ]
+          ],
+          "teaching": {
+            "goal": "Nhận ra 5 nhóm kiến thức nền tảng cần dùng trong các chương sau.",
+            "story": "Trong một cuộc họp, khách nói 'cần báo cáo nhanh', Dev nói 'thêm API', PM nói 'đây là yêu cầu'. Nếu mọi người dùng từ khác nghĩa, nhóm khó thống nhất. BABOK đưa ra ngôn ngữ nền tảng để BA đọc và trao đổi chính xác.",
+            "parts": [
+              [
+                "Năm nhóm nền tảng",
+                "BACCM giúp nhìn một bài toán qua các khái niệm cốt lõi. Key Terms thống nhất thuật ngữ. Requirements Classification Schema giúp phân loại yêu cầu. Stakeholders giúp nhận biết các vai trò liên quan. Requirements and Design giúp phân biệt yêu cầu và thiết kế. Chương 2 sẽ phân tích từng nhóm chi tiết.",
+                "Business Analysis Core Concept Model (BACCM); Key Terms; Requirements Classification Schema; Stakeholders; Requirements and Design."
+              ],
+              [
+                "Tại sao phải học trước?",
+                "Ví dụ 'cần giảm thời gian lập báo cáo' nói về điều cần đáp ứng; 'tạo màn hình báo cáo' có thể là một thiết kế để đáp ứng điều đó. Khi hiểu đúng các khái niệm, BA phân tích vấn đề và giải pháp rõ ràng hơn.",
+                "Foundation = nền tảng; classification = phân loại."
+              ]
+            ],
+            "check": [
+              "Key Concepts có phải một trong sáu Knowledge Areas không?",
+              "Không. Đây là phần kiến thức nền tảng giúp hiểu và áp dụng các vùng kiến thức."
+            ]
+          }
         },
         {
           "id": "1.4.2",
@@ -544,7 +664,52 @@
               "type": "single",
               "difficulty": "foundation"
             }
-          ]
+          ],
+          "teaching": {
+            "goal": "Nhớ 6 Knowledge Areas bằng 6 câu hỏi thực tế, nhận ra đề thi đang hỏi vùng kiến thức nào.",
+            "story": "Giả sử một trung tâm chăm sóc khách hàng muốn giảm thời gian xử lý cuộc gọi. Bạn cần tổ chức công việc, hỏi người dùng, quản lý thay đổi, tìm nguyên nhân, phân tích giải pháp rồi đánh giá hiệu quả. Sáu nhóm công việc này hỗ trợ nhau, không nhất thiết thực hiện theo thứ tự vừa kể.",
+            "parts": [
+              [
+                "1. Tôi tổ chức công việc BA thế nào?",
+                "Business Analysis Planning and Monitoring (BAPM): xác định cách tổ chức và phối hợp công việc BA với stakeholder. Kết quả của nhóm này còn là đầu vào hoặc hướng dẫn cho các task khác. Ví dụ xác định ai tham gia khảo sát, cách quản lý thông tin.",
+                "Planning = lập kế hoạch; monitoring = giám sát; organize and coordinate = tổ chức và phối hợp."
+              ],
+              [
+                "2. Tôi tìm hiểu nhu cầu và phối hợp với ai?",
+                "Elicitation and Collaboration (EC): chuẩn bị, thực hiện khai thác, xác nhận kết quả, truyền đạt thông tin BA và duy trì phối hợp. Ví dụ hỏi điện thoại viên về khó khăn rồi xác nhận lại mình đã hiểu đúng.",
+                "Elicit = khai thác; confirm = xác nhận; collaboration = phối hợp."
+              ],
+              [
+                "3. Tôi quản lý yêu cầu từ lúc hình thành tới khi ngừng sử dụng thế nào?",
+                "Requirements Life Cycle Management (RLCM): quản lý và duy trì yêu cầu, thiết kế; liên kết các thông tin liên quan và đánh giá thay đổi, đạt đồng thuận. Ví dụ yêu cầu tích hợp đổi thì xác định chức năng nào bị tác động.",
+                "Inception = hình thành; retirement = ngừng sử dụng; manage changes = quản lý thay đổi."
+              ],
+              [
+                "4. Tại sao tổ chức cần thay đổi?",
+                "Strategy Analysis (SA): cùng stakeholder xác định nhu cầu có ý nghĩa chiến lược hoặc chiến thuật, tìm cách đáp ứng và bảo đảm chiến lược thay đổi phù hợp với các chiến lược liên quan. Ví dụ tìm lý do tỷ lệ xử lý thành công thấp trước khi chọn công nghệ mới.",
+                "Business need = nhu cầu nghiệp vụ; change strategy = chiến lược thay đổi."
+              ],
+              [
+                "5. Yêu cầu và giải pháp cụ thể là gì?",
+                "Requirements Analysis and Design Definition (RADD): tổ chức, đặc tả, mô hình hóa, kiểm tra chất lượng và xác nhận thông tin; xác định phương án giải pháp và giá trị tiềm năng của từng phương án. Ví dụ mô hình luồng xử lý, so sánh hai phương án định tuyến cuộc gọi.",
+                "Specify = đặc tả; model = mô hình hóa; verify = kiểm tra chất lượng; validate = xác nhận phù hợp nhu cầu."
+              ],
+              [
+                "6. Giải pháp đã tạo ra giá trị chưa?",
+                "Solution Evaluation (SE): đánh giá hiệu suất và giá trị của giải pháp đang sử dụng, đề xuất loại bỏ rào cản làm giảm giá trị. Ví dụ đo thời gian xử lý thực tế và tìm vì sao chưa đạt mục tiêu.",
+                "Performance = hiệu suất; value delivered = giá trị đã mang lại; barrier = rào cản."
+              ],
+              [
+                "Đây không phải quy trình 6 bước",
+                "Bạn có thể bắt đầu từ việc đánh giá hệ thống hiện tại, phát hiện vấn đề rồi quay lại phân tích chiến lược. Khai thác, quản lý vòng đời và lập kế hoạch có thể diễn ra xuyên suốt.",
+                "Logically related, not sequential = liên quan logic, không bắt buộc tuần tự."
+              ]
+            ],
+            "check": [
+              "Hệ thống Callbot đã vận hành. BA đo tỷ lệ cuộc gọi thành công và tìm rào cản. Đang làm KA nào?",
+              "Solution Evaluation – đánh giá hiệu suất và giá trị giải pháp."
+            ]
+          }
         },
         {
           "id": "1.4.3",
@@ -640,7 +805,42 @@
               "type": "single",
               "difficulty": "foundation"
             }
-          ]
+          ],
+          "teaching": {
+            "goal": "Hiểu task là gì, 8 thành phần của một task và điều kiện để bắt đầu công việc.",
+            "story": "Bạn chuẩn bị họp với người dùng để hiểu yêu cầu báo cáo. Bạn có mục tiêu buổi họp, thông tin ban đầu, cách đặt câu hỏi, người cần tham gia và kết quả cần đạt. Đó là cách hình dung một task. Không phải cứ có tài liệu hoàn chỉnh mới bắt đầu được.",
+            "parts": [
+              [
+                "Task có bắt buộc làm theo một thứ tự không?",
+                "Task là một phần công việc BA riêng biệt, có thể chính thức hoặc không. BA có thể làm tuần tự, lặp lại hoặc song song nếu đủ thông tin cần thiết. Hai điểm khởi đầu thường gặp là Analyze Current State (phân tích hiện trạng) và Measure Solution Performance (đo hiệu suất giải pháp), nhưng không phải bắt buộc.",
+                "Discrete piece of work = phần việc riêng biệt; sequentially = tuần tự; iteratively = lặp; simultaneously = đồng thời."
+              ],
+              [
+                "Purpose và Description",
+                "Purpose trả lời tại sao thực hiện task và tạo giá trị gì. Description giải thích kỹ hơn task là gì, vì sao làm và cần đạt điều gì. Ví dụ mục đích là hiểu nhu cầu người dùng; mô tả sẽ nêu công việc khai thác cần thực hiện.",
+                "Purpose = mục đích; Description = mô tả."
+              ],
+              [
+                "Inputs và Outputs",
+                "Inputs là thông tin cần có để bắt đầu, được sử dụng hoặc biến đổi thành kết quả. Có thể đến từ task BA khác hoặc bên ngoài (external). Outputs là kết quả tạo mới, biến đổi hoặc thay đổi trạng thái; có thể chỉ là một phần tài liệu. Cả hai không nhất thiết hoàn chỉnh cuối cùng; đủ cho công việc tiếp theo là được.",
+                "Input = đầu vào; output = đầu ra; sufficiently complete = đủ thông tin để làm tiếp; external = bên ngoài."
+              ],
+              [
+                "Elements, Guidelines and Tools, Techniques",
+                "Elements là các khái niệm giúp hiểu cách làm task, không nhất thiết áp dụng hết. Guideline là hướng dẫn vì sao hoặc làm thế nào; Tool là thứ hỗ trợ thực hiện; chúng có thể là output của task khác. Technique là phương pháp thực hiện, ví dụ phỏng vấn. Một sơ đồ task còn cho biết các task sử dụng output.",
+                "Elements = thành phần kiến thức; Guidelines and Tools = hướng dẫn và công cụ; Techniques = kỹ thuật."
+              ],
+              [
+                "Stakeholders",
+                "Liệt kê những vai trò có khả năng tham gia hoặc chịu ảnh hưởng của task. Không có nghĩa mọi dự án phải có đầy đủ các vai trò đó. Ví dụ dự án nhỏ có thể không có một vị trí chuyên trách riêng.",
+                "Stakeholders = các bên liên quan; not mandatory = không bắt buộc."
+              ]
+            ],
+            "check": [
+              "Đầu vào của task mới chưa phê duyệt cuối cùng nhưng đã đủ để phân tích phần liên quan. Có bắt buộc dừng lại không?",
+              "Không. Theo BABOK, có thể bắt đầu nếu các input cần thiết đã đủ; vẫn phải tuân thủ các ràng buộc thực tế của tổ chức."
+            ]
+          }
         },
         {
           "id": "1.4.4",
@@ -728,7 +928,27 @@
               "type": "single",
               "difficulty": "foundation"
             }
-          ]
+          ],
+          "teaching": {
+            "goal": "Phân biệt năng lực của BA với phương pháp BA sử dụng.",
+            "story": "Hai BA cùng dùng kỹ thuật phỏng vấn. Người thứ nhất đọc một danh sách câu hỏi và bỏ qua mâu thuẫn. Người thứ hai lắng nghe, hỏi sâu và làm rõ câu trả lời. Cùng kỹ thuật nhưng hiệu quả khác nhau vì năng lực khác nhau.",
+            "parts": [
+              [
+                "Competency là gì?",
+                "Đó là kiến thức, kỹ năng, hành vi, đặc điểm và phẩm chất giúp làm tốt nghề BA. Ví dụ tư duy phân tích, giao tiếp và khả năng phối hợp. Những năng lực này cũng có ích ở nghề khác, không riêng BA.",
+                "Underlying competencies = năng lực nền tảng; knowledge = kiến thức; skills = kỹ năng; behaviours = hành vi."
+              ],
+              [
+                "Ba phần mô tả năng lực",
+                "Purpose: tại sao BA cần năng lực đó? Definition: năng lực gồm kỹ năng và chuyên môn gì? Effectiveness Measures: quan sát dấu hiệu nào để biết người đó thể hiện năng lực? Ví dụ với giao tiếp, một dấu hiệu là người nghe hiểu đúng thông tin.",
+                "Purpose = mục đích; Definition = định nghĩa; Effectiveness Measures = thước đo hiệu quả."
+              ]
+            ],
+            "check": [
+              "Muốn đánh giá BA có thể hiện năng lực giao tiếp tốt hay không, đọc phần nào của BABOK?",
+              "Effectiveness Measures – các dấu hiệu giúp xác định năng lực được thể hiện."
+            ]
+          }
         },
         {
           "id": "1.4.5",
@@ -816,7 +1036,27 @@
               "type": "single",
               "difficulty": "foundation"
             }
-          ]
+          ],
+          "teaching": {
+            "goal": "Hiểu kỹ thuật là cách làm, biết chọn kỹ thuật phù hợp chứ không học máy móc.",
+            "story": "Bạn cần tìm hiểu quy trình gọi điện. Phỏng vấn quản lý cho bạn biết quy trình dự kiến. Quan sát điện thoại viên cho bạn thấy họ thực sự thao tác ra sao. Workshop giúp các nhóm thống nhất điểm còn mâu thuẫn. Cả ba đều có thể phục vụ một công việc khai thác yêu cầu.",
+            "parts": [
+              [
+                "Một task có thể dùng nhiều kỹ thuật",
+                "BABOK cung cấp các cách phổ biến để thực hiện task. Bạn có thể chọn một kỹ thuật, thay thế hoặc kết hợp nhiều kỹ thuật. Không phải cứ dùng đúng 50 kỹ thuật trong sách mới được; bạn có thể điều chỉnh hoặc tạo kỹ thuật phù hợp mục tiêu.",
+                "Technique = kỹ thuật; alternatively = thay thế nhau; in conjunction = kết hợp; not exhaustive = không phải danh sách đầy đủ."
+              ],
+              [
+                "Bốn phần mô tả một technique",
+                "Purpose: dùng làm gì và khi nào phù hợp? Description: kỹ thuật là gì và cách sử dụng? Elements: cần hiểu các khái niệm nào để dùng? Usage Considerations: điều kiện nào làm kỹ thuật hiệu quả hơn hoặc kém hiệu quả? Ví dụ phỏng vấn giúp hiểu sâu từng người nhưng có thể tốn thời gian nếu phải hỏi nhiều người.",
+                "Purpose = mục đích; Description = mô tả; Elements = thành phần; Usage Considerations = cân nhắc khi sử dụng."
+              ]
+            ],
+            "check": [
+              "BABOK có bắt buộc chỉ được sử dụng các kỹ thuật được liệt kê trong sách không?",
+              "Không. BA có thể điều chỉnh hoặc xây dựng kỹ thuật khác nếu phù hợp với mục tiêu và tình huống."
+            ]
+          }
         },
         {
           "id": "1.4.6",
@@ -908,7 +1148,37 @@
               "type": "single",
               "difficulty": "foundation"
             }
-          ]
+          ],
+          "teaching": {
+            "goal": "Hiểu perspective là cách nhìn cùng một vấn đề, và phân biệt 5 góc nhìn trong BABOK.",
+            "story": "Một doanh nghiệp muốn nâng cấp nền tảng báo cáo. BA có thể nhìn bài toán qua dữ liệu, công nghệ, quy trình hoặc kiến trúc nghiệp vụ. Nếu phát triển từng phần và nhận phản hồi liên tục, còn có góc nhìn Agile. Đây là nhiều cách tiếp cận cùng một sáng kiến, không phải chọn duy nhất một.",
+            "parts": [
+              [
+                "Năm chiếc kính nhìn bài toán",
+                "Agile: tập trung thích ứng và phản hồi khi thay đổi. Business Intelligence (BI): tập trung thông tin, dữ liệu phục vụ quyết định. Information Technology (IT): tập trung giải pháp công nghệ. Business Architecture: nhìn cấu trúc và năng lực nghiệp vụ. Business Process Management (BPM): nhìn quy trình và cải tiến cách vận hành. Đây là cách liên tưởng; từng góc nhìn sẽ được học kỹ ở chương 11.",
+                "Agile = linh hoạt; BI = phân tích và khai thác thông tin; IT = công nghệ thông tin; Business Architecture = kiến trúc nghiệp vụ; BPM = quản lý quy trình nghiệp vụ."
+              ],
+              [
+                "Một sáng kiến có thể dùng nhiều perspective",
+                "Ví dụ xây kho dữ liệu có thể dùng BI để hiểu dữ liệu phục vụ quyết định và IT để phân tích tích hợp. Danh sách 5 góc nhìn của BABOK không bao quát mọi tình huống và chúng không loại trừ nhau.",
+                "Not mutually exclusive = không loại trừ lẫn nhau; context = bối cảnh."
+              ],
+              [
+                "Năm phần mô tả một perspective",
+                "Change Scope: tổ chức thay đổi phần nào, tác động ra sao, giải quyết vấn đề gì và đo giá trị thế nào? Business Analysis Scope: stakeholder, vai trò BA, kết quả BA mong đợi. Methodologies, Approaches and Techniques: phương pháp đặc thù. Underlying Competencies: năng lực nổi bật. Impact on Knowledge Areas: các KA được áp dụng hoặc điều chỉnh ra sao trong bối cảnh đó.",
+                "Change Scope = phạm vi thay đổi; Business Analysis Scope = phạm vi BA; Impact on Knowledge Areas = ảnh hưởng lên các vùng kiến thức."
+              ],
+              [
+                "Hai điểm đặc biệt trong cấu trúc",
+                "Business Architecture trình bày reference models thay cho methodologies/approaches. BPM trình bày frameworks thay cho approaches. Các kỹ thuật riêng ở phần Perspectives là kỹ thuật phù hợp đặc biệt với góc nhìn đó và chưa có trong chương Techniques.",
+                "Reference models = mô hình tham chiếu; frameworks = khung phương pháp."
+              ]
+            ],
+            "check": [
+              "Dự án dữ liệu áp dụng đồng thời BI và IT. Có trái với BABOK không?",
+              "Không. Một sáng kiến có thể dùng nhiều perspective cùng lúc."
+            ]
+          }
         }
       ]
     },
